@@ -1,0 +1,3 @@
+The repositories in the roman-corgi organization are managed by the Roman Coronagraph Community Participation Program (CPP).  All members of the CPP must abide by the CPP Collaboration Agreement: https://docs.google.com/document/d/1Z2FAGD3KSqiNx5jbS_iIG1dv8aZZPJ8ENeo9EMBFH0s
+
+Everyone contributing or interacting with any of the roman-corgi repositories must abide by the Anti-Harassment Policy of the CPP Collaboration Agreement (https://docs.google.com/document/d/1Z2FAGD3KSqiNx5jbS_iIG1dv8aZZPJ8ENeo9EMBFH0s/edit?tab=t.0#heading=h.1c4nomlb36ko). This applies to both CPP members and users unaffiliated with the CPP.
